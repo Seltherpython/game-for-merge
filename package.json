@@ -1,0 +1,21 @@
+{
+  "name": "island-of-naila",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Mobile-first open-world survival RPG on Babylon.js: a castaway, a shipwreck, a survivor named Naila and a cursed village.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^9.40.0",
+    "@babylonjs/materials": "^9.40.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

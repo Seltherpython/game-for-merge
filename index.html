@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Island of Naila</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; font-family: system-ui, sans-serif; color: #f4e6c8; touch-action: none; user-select: none; -webkit-user-select: none; }
+      #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; }
+      #hud { position: fixed; top: env(safe-area-inset-top, 0); left: 0; right: 0; padding: 12px 16px; pointer-events: none; text-shadow: 0 1px 4px #000; }
+      #quest { font-size: 15px; font-weight: 600; }
+      #log { margin-top: 6px; font-size: 14px; opacity: 0.9; min-height: 1.2em; }
+      #dialog { position: fixed; left: 50%; bottom: 150px; transform: translateX(-50%); max-width: 88vw; background: rgba(10, 12, 22, 0.78); border: 1px solid #c79a55; border-radius: 12px; padding: 12px 16px; display: none; font-size: 15px; line-height: 1.4; }
+      #joy { position: fixed; left: 24px; bottom: 24px; width: 140px; height: 140px; border-radius: 50%; background: rgba(255, 220, 160, 0.12); border: 2px solid rgba(255, 220, 160, 0.35); }
+      #joyKnob { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: rgba(255, 220, 160, 0.45); }
+      .btn { position: fixed; right: 24px; width: 84px; height: 84px; border-radius: 50%; border: 2px solid rgba(255, 220, 160, 0.5); background: rgba(20, 22, 34, 0.6); color: #ffe7b8; font-size: 15px; font-weight: 700; }
+      #btnAct { bottom: 36px; }
+      #btnAtk { bottom: 130px; right: 40px; }
+      #hint { position: fixed; top: 46%; left: 50%; transform: translate(-50%, -50%); font-size: 13px; opacity: 0.6; pointer-events: none; display: none; }
+      @media (hover: hover) and (pointer: fine) { #joy, .btn { display: none; } #hint { display: block; } }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div id="quest">Stranded</div>
+      <div id="log"></div>
+    </div>
+    <div id="dialog"></div>
+    <div id="hint">WASD / arrows to move · E to interact · Space to strike</div>
+    <div id="joy"><div id="joyKnob"></div></div>
+    <button id="btnAct" class="btn">USE</button>
+    <button id="btnAtk" class="btn">STRIKE</button>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
